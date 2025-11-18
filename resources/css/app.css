@@ -1,0 +1,25 @@
+:root {
+    --primario: #0d6efd;
+    --secundario: #ff7a00;
+    --fondo: #f7f9fc;
+    --texto: #1f2937;
+}
+
+body {
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+
+.btn-primary {
+    background-color: var(--primario) !important;
+    border-color: var(--primario) !important;
+    color: #fff !important;
+}
+
+
+.btn-success {
+    background-color: var(--secundario) !important;
+    border-color: var(--secundario) !important;
+    color: #fff !important;
+}
